@@ -1,0 +1,16 @@
+Database Structure Description
+==============================
+System Type: In-Memory Chat Application
+Storage Method: Python Dictionary (RAM)
+
+Structure:
+{
+    "username_1": <socket_object_1>,
+    "username_2": <socket_object_2>,
+    ...
+}
+
+Key: String (The user's nickname)
+Value: Python Socket Object (The active TCP connection)
+
+Note: No external SQL/NoSQL file is required as data is not persistent.
